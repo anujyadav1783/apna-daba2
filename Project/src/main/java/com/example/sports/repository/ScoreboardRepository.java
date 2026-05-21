@@ -1,0 +1,1 @@
+package com.example.sports.repository; import com.example.sports.model.Scoreboard; import org.springframework.data.jpa.repository.JpaRepository; public interface ScoreboardRepository extends JpaRepository<Scoreboard,Long>{} 
